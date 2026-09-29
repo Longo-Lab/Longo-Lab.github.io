@@ -24,8 +24,8 @@ Below is a list of projects containing RNA-seq data.
 | T41B | 12m | C31 |  | Cortex  | 1h | Single-cell | T41B_C31_snRNAseq | [T41B_C31_snRNAseq](https://github.com/Longo-Lab/T41B_C31_snRNAseq) |
 | T41B | 16m | BD10-2 | LTP | Hippocampal | 24h | Bulk | t41b_BD10-2_stim | [T41B_BD10-2_stim](https://github.com/Longo-Lab/T41B_BD10-2_stim) |
 | T41B | 16m | BD10-2 |  | Hippocampal | 1h | Bulk | T41B_BD10-2 | [T41B_BD10-2](https://github.com/Longo-Lab/T41B_BD10-2) |
-| zQ175 | ?12m | C31 |  | Cortex  | 1h | Single-cell | zQ175_C31_scRNAseq | [zQ175_C31_scRNAseq](https://github.com/Longo-Lab/zQ175_C31_scRNAseq) |
-| zQ175 | ?12m | BD10-3 |  | Cortex  | 1h | Single-cell | zQ175_BD10-3_scRNAseq | [zQ175_BD10-3_scRNAseq](https://github.com/Longo-Lab/zQ175_BD10-3_scRNAseq) |
+| zQ175 | ?6m | C31 |  | Striatum  | 1h | Single-cell | zQ175_C31_scRNAseq | [zQ175_C31_scRNAseq](https://github.com/Longo-Lab/zQ175_C31_scRNAseq) |
+| zQ175 | ?6m | BD10-3 |  | Striatum  | 1h | Single-cell | zQ175_BD10-3_scRNAseq | [zQ175_BD10-3_scRNAseq](https://github.com/Longo-Lab/zQ175_BD10-3_scRNAseq) |
 
 <div class="img-frame">
   <img src="/assets/images/geno-drug.png" />

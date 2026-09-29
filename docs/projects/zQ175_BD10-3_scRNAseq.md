@@ -10,13 +10,13 @@ nav_order: 12
 
 [View on GitHub](#){: .btn .btn-primary .disabled }
 [Counts dashboard](https://longo-stanford.shinyapps.io/count_zQ175_BD10-3_scRNAseq/){: .btn .btn-secondary }
-[DE dashboard](#){: .btn .btn-secondary .disabled }
+[DE dashboard](https://longo-stanford.shinyapps.io/de_zQ175_BD10-3_scRNAseq/){: .btn .btn-secondary }
 
 {: .info }
 > - **Model**: zQ175
-> - **Age**: ??12 month
+> - **Age**: ??6 month
 > - **Drug**: BD10-3
-> - **Tissue**: Cortex
+> - **Tissue**: Striatum
 > - **Time since last dose**: 1h
 > - **RNA-seq type**: Single-cell
 

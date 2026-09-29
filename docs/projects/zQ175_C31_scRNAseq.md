@@ -10,13 +10,13 @@ nav_order: 11
 
 [View on GitHub](#){: .btn .btn-primary .disabled }
 [Counts dashboard](https://longo-stanford.shinyapps.io/count_zQ175_C31_scRNAseq/){: .btn .btn-secondary }
-[DE dashboard](#){: .btn .btn-secondary .disabled }
+[DE dashboard](https://longo-stanford.shinyapps.io/de_zQ175_C31_scRNAseq/){: .btn .btn-secondary }
 
 {: .info }
 > - **Model**: zQ175
-> - **Age**: ??12 month
+> - **Age**: ??6 month
 > - **Drug**: C31
-> - **Tissue**: Cortex
+> - **Tissue**: Striatum
 > - **Time since last dose**: 1h
 > - **RNA-seq type**: Single-cell
 
