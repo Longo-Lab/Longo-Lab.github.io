@@ -31,8 +31,7 @@ enable_copy_code_button: true
 
 # Google Analytics (GA4) — both the just-the-docs theme (all /docs pages)
 # and the custom splash page layout already render the gtag.js snippet
-# whenever this is set; nothing else needs to change. Uncomment and fill
-# in your GA4 measurement ID (format G-XXXXXXXXXX) to turn tracking on.
-# Multiple IDs can be comma-separated.
-# ga_tracking: G-XXXXXXXXXX
-# ga_tracking_anonymize_ip: true
+# whenever this is set; nothing else needs to change. Multiple IDs can
+# be comma-separated.
+ga_tracking: G-QW4Y770M4Q
+ga_tracking_anonymize_ip: true
